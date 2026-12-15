@@ -1,0 +1,264 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* SafeSpace CSS Design Tokens */
+  --color-primary-50: #F0FDFA;
+  --color-primary-100: #CCFBF1;
+  --color-primary-200: #99F6E4;
+  --color-primary-300: #5EEAD4;
+  --color-primary-400: #2DD4BF;
+  --color-primary-500: #14B8A6;
+  --color-primary-600: #0D9488;
+  --color-primary-700: #0F766E;
+  --color-primary-800: #115E59;
+  --color-primary-900: #134E4A;
+
+  /* Secondary Palettes */
+  --color-sage-500: #3BB77E;
+  --color-sage-100: #E3F7EC;
+  --color-lavender-500: #9D77F1;
+  --color-lavender-100: #F3EFFF;
+  --color-peach-500: #F69634;
+  --color-peach-100: #FEF4E6;
+
+  /* Backgrounds */
+  --color-canvas: #F5F8F7;
+  --color-surface: #FFFFFF;
+  --color-canvas-muted: #EEF4F2;
+  --color-border: #E3ECE9;
+
+  /* Typography / Text */
+  --color-ink-primary: #132E2B;
+  --color-ink-secondary: #385350;
+  --color-ink-muted: #637E7A;
+  --color-ink-light: #91A8A5;
+
+  /* Elevation / Shadows */
+  --shadow-calm-sm: 0 2px 8px -1px rgba(13, 148, 136, 0.06), 0 1px 3px rgba(19, 46, 43, 0.03);
+  --shadow-calm: 0 6px 20px -3px rgba(13, 148, 136, 0.07), 0 2px 6px -1px rgba(19, 46, 43, 0.04);
+  --shadow-calm-hover: 0 10px 28px -4px rgba(13, 148, 136, 0.12), 0 3px 8px -2px rgba(19, 46, 43, 0.05);
+
+  /* Border Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Custom subtle calm scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F0F4F2;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #CBDAD6;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #9BB3AE;
+  }
+}
+
+@layer components {
+  /* Calm Card Styles */
+  .safe-card {
+    @apply bg-canvas-surface rounded-calm border border-canvas-border shadow-calm transition-all duration-200 ease-calm;
+  }
+
+  .safe-card-hover {
+    @apply safe-card hover:shadow-calm-hover hover:-translate-y-0.5;
+  }
+
+  .safe-card-pastel {
+    @apply bg-teal-50/50 rounded-calm border border-teal-100/70 shadow-calm-xs;
+  }
+
+  /* Accessible Calm Focus Rings */
+  .safe-focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2 focus:ring-offset-canvas;
+  }
+
+  /* Frosted Glass Effect for Navigation / Overlays */
+  .safe-glass {
+    @apply bg-canvas-surface/85 backdrop-blur-md border-b border-canvas-border/80;
+  }
+
+  /* Form Input Base Style */
+  .safe-input {
+    @apply w-full rounded-calm border border-canvas-border bg-white px-4 py-3 text-ink-primary placeholder-ink-light text-sm transition-all duration-150 safe-focus-ring hover:border-teal-300;
+  }
+}
+
+/* SafeSpace Calm Motion Animations */
+@keyframes calmBgDrift {
+  0% {
+    transform: scale(1.06) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.11) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes calmFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(2deg);
+  }
+}
+
+@keyframes calmFloatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(10px, -18px, 0);
+  }
+}
+
+@keyframes calmFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes calmPageEnter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes leafDriftA {
+  0% {
+    transform: translate3d(0, -10px, 0) rotate(-6deg);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate3d(18px, 24px, 0) rotate(12deg);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(0, -10px, 0) rotate(-6deg);
+    opacity: 0.35;
+  }
+}
+
+@keyframes leafDriftB {
+  0% {
+    transform: translate3d(0, 8px, 0) rotate(8deg);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translate3d(-16px, -20px, 0) rotate(-10deg);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(0, 8px, 0) rotate(8deg);
+    opacity: 0.3;
+  }
+}
+
+@keyframes cardEntrance {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-calm-bg {
+  animation: calmBgDrift 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-calm-float {
+  animation: calmFloat 7s ease-in-out infinite;
+}
+
+.animate-calm-float-slow {
+  animation: calmFloatSlow 11s ease-in-out infinite;
+}
+
+.animate-calm-fade-up {
+  animation: calmFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-calm-fade-up-delay-1 {
+  animation: calmFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+}
+
+.animate-calm-fade-up-delay-2 {
+  animation: calmFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both;
+}
+
+.animate-calm-fade-up-delay-3 {
+  animation: calmFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.36s both;
+}
+
+.animate-calm-page {
+  animation: calmPageEnter 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-leaf-a {
+  animation: leafDriftA 9s ease-in-out infinite;
+}
+
+.animate-leaf-b {
+  animation: leafDriftB 11.5s ease-in-out infinite;
+}
+
+.animate-card-enter {
+  animation: cardEntrance 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-calm-bg,
+  .animate-calm-float,
+  .animate-calm-float-slow,
+  .animate-calm-fade-up,
+  .animate-calm-fade-up-delay-1,
+  .animate-calm-fade-up-delay-2,
+  .animate-calm-fade-up-delay-3,
+  .animate-calm-page,
+  .animate-leaf-a,
+  .animate-leaf-b,
+  .animate-card-enter {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+  }
+}

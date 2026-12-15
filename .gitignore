@@ -1,0 +1,12 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+
+# Environment & secret files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*

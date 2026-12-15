@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Soft morning sky blending sage-mint, warm sunlight, and subtle lavender -->
+    <linearGradient id="meadowSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7E0F6" />
+      <stop offset="35%" stop-color="#E4F5EE" />
+      <stop offset="70%" stop-color="#FBF3DE" />
+      <stop offset="100%" stop-color="#D6EFE8" />
+    </linearGradient>
+
+    <!-- Warm golden sun glow behind the tree -->
+    <radialGradient id="morningSun" cx="62%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#FFFDF0" stop-opacity="0.98" />
+      <stop offset="28%" stop-color="#FDE9B2" stop-opacity="0.78" />
+      <stop offset="62%" stop-color="#F6D58E" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#E4F5EE" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Distant lavender-teal hills -->
+    <linearGradient id="farHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B9C7D8" />
+      <stop offset="100%" stop-color="#D8E8E4" />
+    </linearGradient>
+
+    <!-- Midground muted teal-sage ridge -->
+    <linearGradient id="midHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7CB3A5" />
+      <stop offset="100%" stop-color="#B4D9CB" />
+    </linearGradient>
+
+    <!-- Sunlit sage meadow -->
+    <linearGradient id="meadowGround" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8BC49E" />
+      <stop offset="50%" stop-color="#A8D5AC" />
+      <stop offset="100%" stop-color="#6DA888" />
+    </linearGradient>
+
+    <!-- Golden meadow sun path -->
+    <radialGradient id="groundSunPool" cx="56%" cy="78%" r="36%">
+      <stop offset="0%" stop-color="#F9E5A0" stop-opacity="0.72" />
+      <stop offset="65%" stop-color="#CBE3AF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#8BC49E" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Tree trunk gradient -->
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A392C" />
+      <stop offset="55%" stop-color="#6B513D" />
+      <stop offset="100%" stop-color="#8A694D" />
+    </linearGradient>
+
+    <!-- Golden canopy layered gradients -->
+    <radialGradient id="canopyDeep" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#E8A938" />
+      <stop offset="65%" stop-color="#C98322" />
+      <stop offset="100%" stop-color="#9B611B" />
+    </radialGradient>
+    <radialGradient id="canopyMid" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#F7CA54" />
+      <stop offset="70%" stop-color="#E09D2D" />
+      <stop offset="100%" stop-color="#BA791E" />
+    </radialGradient>
+    <radialGradient id="canopyGlow" cx="55%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FFF0A8" />
+      <stop offset="60%" stop-color="#F7C74F" />
+      <stop offset="100%" stop-color="#E5A232" />
+    </radialGradient>
+
+    <!-- Morning mist band -->
+    <linearGradient id="softMist" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F8FCFA" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Morning Sun -->
+  <rect width="1920" height="1080" fill="url(#meadowSky)" />
+  <rect width="1920" height="1080" fill="url(#morningSun)" />
+
+  <!-- Subtle diagonal sunlight rays -->
+  <g opacity="0.22" fill="#FFF8DC">
+    <polygon points="1220,380 420,1080 680,1080 1280,410" />
+    <polygon points="1260,400 840,1080 1120,1080 1330,425" />
+    <polygon points="1180,350 100,980 280,1080 1220,380" />
+  </g>
+
+  <!-- Distant Lavender & Muted Teal Hills -->
+  <path d="M0 640 Q310 520 690 595 T1390 565 T1920 610 L1920 820 L0 820 Z" fill="url(#farHill)" opacity="0.72" />
+  <rect x="0" y="540" width="1920" height="150" fill="url(#softMist)" />
+
+  <!-- Midground Sage-Teal Ridge -->
+  <path d="M0 700 Q420 595 860 665 T1620 620 T1920 675 L1920 850 L0 850 Z" fill="url(#midHill)" opacity="0.82" />
+  <rect x="0" y="610" width="1920" height="135" fill="url(#softMist)" />
+
+  <!-- Meadow Ground -->
+  <path d="M0 735 Q480 680 960 725 T1920 710 L1920 1080 L0 1080 Z" fill="url(#meadowGround)" />
+  <rect width="1920" height="1080" fill="url(#groundSunPool)" />
+
+  <!-- Gentle Tree Shadow on Meadow -->
+  <ellipse cx="870" cy="865" rx="280" ry="38" fill="#3C6E58" opacity="0.26" />
+
+  <!-- Majestic Golden Tree Trunk & Branches -->
+  <g fill="url(#trunkGrad)">
+    <path d="M905 860 C912 760 916 680 910 590 C895 520 850 470 795 430 L815 415 C868 455 908 498 925 555 C940 500 968 455 1020 405 L1042 422 C992 470 962 520 956 592 C954 685 964 765 985 862 C958 872 930 872 905 860 Z" />
+    <path d="M928 575 C900 500 885 450 865 390 L886 385 C908 442 925 492 945 562 Z" />
+    <path d="M945 560 C975 495 1015 445 1075 415 L1085 432 C1028 462 990 510 960 572 Z" />
+  </g>
+
+  <!-- Golden Tree Canopy (Layered Foliage Clouds for Natural Depth) -->
+  <g>
+    <!-- Back shadow foliage -->
+    <circle cx="805" cy="415" r="145" fill="url(#canopyDeep)" opacity="0.92" />
+    <circle cx="1070" cy="425" r="140" fill="url(#canopyDeep)" opacity="0.92" />
+    <circle cx="935" cy="300" r="170" fill="url(#canopyDeep)" opacity="0.95" />
+
+    <!-- Mid golden foliage -->
+    <circle cx="725" cy="435" r="120" fill="url(#canopyMid)" opacity="0.92" />
+    <circle cx="1150" cy="435" r="115" fill="url(#canopyMid)" opacity="0.92" />
+    <circle cx="855" cy="325" r="145" fill="url(#canopyMid)" opacity="0.95" />
+    <circle cx="1025" cy="330" r="150" fill="url(#canopyMid)" opacity="0.95" />
+    <circle cx="940" cy="420" r="135" fill="url(#canopyMid)" opacity="0.94" />
+
+    <!-- Sunlit top & right canopy highlights -->
+    <circle cx="955" cy="245" r="125" fill="url(#canopyGlow)" opacity="0.9" />
+    <circle cx="1065" cy="305" r="125" fill="url(#canopyGlow)" opacity="0.88" />
+    <circle cx="845" cy="285" r="110" fill="url(#canopyGlow)" opacity="0.82" />
+    <circle cx="1140" cy="395" r="95" fill="url(#canopyGlow)" opacity="0.85" />
+    <circle cx="765" cy="390" r="95" fill="url(#canopyGlow)" opacity="0.78" />
+  </g>
+
+  <!-- Soft Bokeh Sunlight & Drifting Golden Leaves -->
+  <g fill="#FFF7C8" opacity="0.55">
+    <circle cx="640" cy="480" r="9" />
+    <circle cx="715" cy="540" r="6" />
+    <circle cx="1180" cy="495" r="8" />
+    <circle cx="1265" cy="440" r="11" />
+    <circle cx="1120" cy="585" r="7" />
+    <circle cx="790" cy="610" r="5" />
+  </g>
+
+  <!-- Soft Foreground Meadow Grass Contours -->
+  <path d="M0 915 Q420 865 890 925 T1920 905 L1920 1080 L0 1080 Z" fill="#6AA383" opacity="0.42" />
+  <path d="M0 990 Q540 945 1060 995 T1920 975 L1920 1080 L0 1080 Z" fill="#4D8468" opacity="0.38" />
+</svg>

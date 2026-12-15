@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D9F5F0" />
+      <stop offset="38%" stop-color="#E7FAF3" />
+      <stop offset="72%" stop-color="#F7FBF9" />
+      <stop offset="100%" stop-color="#CBECE6" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="52%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#FFFDF5" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#FEF4E6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#E7FAF3" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="farMtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87BFB7" />
+      <stop offset="100%" stop-color="#B8DFD8" />
+    </linearGradient>
+    <linearGradient id="midMtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A948A" />
+      <stop offset="100%" stop-color="#84BEB5" />
+    </linearGradient>
+    <linearGradient id="nearMtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22685F" />
+      <stop offset="100%" stop-color="#428B81" />
+    </linearGradient>
+    <linearGradient id="lakeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9CD4CB" />
+      <stop offset="45%" stop-color="#BEE7E0" />
+      <stop offset="100%" stop-color="#7CB8AE" />
+    </linearGradient>
+    <linearGradient id="mistBand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F0FDFA" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Soft Dawn Sun Glow -->
+  <rect width="1920" height="1080" fill="url(#skyGrad)" />
+  <rect width="1920" height="1080" fill="url(#sunGlow)" />
+  <circle cx="998" cy="345" r="92" fill="#FFFDF7" opacity="0.85" />
+
+  <!-- Soft Clouds -->
+  <g fill="#FFFFFF" opacity="0.45">
+    <ellipse cx="360" cy="210" rx="220" ry="38" />
+    <ellipse cx="450" cy="195" rx="140" ry="30" />
+    <ellipse cx="1450" cy="240" rx="260" ry="42" />
+    <ellipse cx="1560" cy="222" rx="150" ry="28" />
+  </g>
+
+  <!-- Distant Mountain Range -->
+  <path d="M0 540 L210 400 L430 490 L680 330 L940 465 L1180 345 L1460 460 L1720 355 L1920 445 L1920 740 L0 740 Z" fill="url(#farMtn)" opacity="0.72" />
+
+  <!-- Valley Mist Layer 1 -->
+  <rect x="0" y="455" width="1920" height="150" fill="url(#mistBand)" />
+
+  <!-- Midground Mountain Range -->
+  <path d="M0 620 L180 495 L410 580 L640 435 L880 565 L1140 420 L1380 545 L1650 430 L1920 555 L1920 780 L0 780 Z" fill="url(#midMtn)" opacity="0.86" />
+
+  <!-- Valley Mist Layer 2 -->
+  <rect x="0" y="540" width="1920" height="140" fill="url(#mistBand)" />
+
+  <!-- Foreground Forested Ridges -->
+  <path d="M0 660 Q280 570 590 650 T1240 645 T1920 625 L1920 790 L0 790 Z" fill="url(#nearMtn)" opacity="0.92" />
+
+  <!-- Tranquil Alpine Lake -->
+  <rect x="0" y="715" width="1920" height="365" fill="url(#lakeGrad)" />
+  <ellipse cx="998" cy="790" rx="340" ry="26" fill="#FFFDF5" opacity="0.35" />
+  <ellipse cx="998" cy="845" rx="220" ry="16" fill="#FFFFFF" opacity="0.28" />
+  <ellipse cx="998" cy="905" rx="140" ry="10" fill="#FFFFFF" opacity="0.22" />
+
+  <!-- Subtle Lake Reflection of Mountains -->
+  <path d="M0 715 L180 825 L410 755 L640 875 L880 770 L1140 885 L1380 780 L1650 870 L1920 775 L1920 715 Z" fill="#2B7A70" opacity="0.22" />
+
+  <!-- Foreground Pine Silhouettes (Left & Right Framing) -->
+  <g fill="#134E4A" opacity="0.85">
+    <polygon points="75,745 120,565 165,745" />
+    <polygon points="145,755 185,605 225,755" />
+    <polygon points="215,748 250,635 285,748" />
+    <polygon points="1640,750 1678,625 1716,750" />
+    <polygon points="1700,755 1748,575 1796,755" />
+    <polygon points="1785,750 1835,540 1885,750" />
+  </g>
+
+  <!-- Soft Foreground Meadow Bank -->
+  <path d="M0 950 Q480 890 960 955 T1920 935 L1920 1080 L0 1080 Z" fill="#215E42" opacity="0.35" />
+  <path d="M0 1010 Q520 965 1080 1015 T1920 995 L1920 1080 L0 1080 Z" fill="#134E4A" opacity="0.45" />
+</svg>
